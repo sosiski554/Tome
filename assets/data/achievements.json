@@ -1,0 +1,134 @@
+[
+  {
+    "id": "first_book",
+    "title": "Начинающий читатель",
+    "description": "Прочитайте свою первую книгу",
+    "icon": "📖",
+    "target": 1,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "books_finished",
+    "category": "reading"
+  },
+  {
+    "id": "book_lover",
+    "title": "Любитель книг",
+    "description": "Прочитайте 5 книг",
+    "icon": "❤️",
+    "target": 5,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "books_finished",
+    "category": "reading"
+  },
+  {
+    "id": "bookworm",
+    "title": "Книжный червь",
+    "description": "Прочитайте 10 книг",
+    "icon": "📚",
+    "target": 10,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "books_finished",
+    "category": "reading"
+  },
+  {
+    "id": "pages_100",
+    "title": "Страничный гурман",
+    "description": "Прочитайте 100 страниц",
+    "icon": "📄",
+    "target": 100,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "pages_read",
+    "category": "progress"
+  },
+  {
+    "id": "pages_1000",
+    "title": "Опытный читатель",
+    "description": "Прочитайте 1000 страниц",
+    "icon": "📑",
+    "target": 1000,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "pages_read",
+    "category": "progress"
+  },
+  {
+    "id": "pages_5000",
+    "title": "Книжный маньяк",
+    "description": "Прочитайте 5000 страниц",
+    "icon": "🏆",
+    "target": 5000,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "pages_read",
+    "category": "progress"
+  },
+  {
+    "id": "streak_7",
+    "title": "Регулярный читатель",
+    "description": "Читайте 7 дней подряд",
+    "icon": "🔥",
+    "target": 7,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "reading_days",
+    "category": "consistency"
+  },
+  {
+    "id": "streak_30",
+    "title": "Преданный книголюб",
+    "description": "Читайте 30 дней",
+    "icon": "⭐",
+    "target": 30,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "reading_days",
+    "category": "consistency"
+  },
+  {
+    "id": "genres_3",
+    "title": "Разносторонний читатель",
+    "description": "Прочитайте книги 3 разных жанров",
+    "icon": "🎭",
+    "target": 3,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "different_genres",
+    "category": "variety"
+  },
+  {
+    "id": "genres_5",
+    "title": "Литературный гурман",
+    "description": "Прочитайте книги 5 разных жанров",
+    "icon": "👑",
+    "target": 5,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "different_genres",
+    "category": "variety"
+  },
+  {
+    "id": "speed_reader",
+    "title": "Скоростное чтение",
+    "description": "Прочитайте книгу за один день",
+    "icon": "⚡",
+    "target": 1,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "fast_reading",
+    "category": "speed"
+  },
+  {
+    "id": "note_taker",
+    "title": "Вдумчивый читатель",
+    "description": "Создайте 10 заметок",
+    "icon": "✏️",
+    "target": 10,
+    "current": 0,
+    "isUnlocked": false,
+    "type": "notes_created",
+    "category": "engagement"
+  }
+]
